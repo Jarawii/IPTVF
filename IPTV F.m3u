@@ -1,0 +1,51 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/Cartoon_Network_2010_logo.svg",CARTOON NETWORK
+http://181.78.201.70:8000/play/a0h0/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9a/Cinecanal_antes2010.jpg",CINECANAL
+http://181.119.86.68:8000/play/b036/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/08/De_pelicula_logo.png",DE PELICULA
+http://181.119.85.222:8000/play/a013/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/directv-sports-logo.png",DIRECTTV SPORTS
+http://179.51.136.19:8000/play/DSPORTS1/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/27/Investigation_Discovery_Logo_2018.svg",DISCOVERY ID
+http://181.119.86.68:8000/play/c001/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Discovery_kids_logo.png",DISCOVERY KIDS
+http://181.119.85.222:8000/play/a009/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d2/2019_Disney_Channel_logo.svg",DISNEY CHANEL
+http://181.119.86.68:8000/play/c003/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/1200px-2024_Disney_Jr._Logo.svg.png",DISNEY JUNIOR
+http://179.51.136.19:8000/play/a1g3/index.m3u8
+#EXTINF:-1 tvg-logo="https://corporate.televisaunivision.com/wp-content/uploads/sites/5/2022/01/descarga-1.png?w=300",DISTRITO COMEDIA
+http://181.119.85.222:8000/play/a02f/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/Ecuador_TV.jpg",ECUADORTV
+https://samson.streamerr.co:8081/shogun/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/HBO_Plus.png",HBO
+http://181.189.244.253:8000/play/a018/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/1200px-HBO_Xtreme.svg.png",HBO EXTREME
+http://181.189.244.253:8000/play/a01c/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/HBO_Family_logo.png",HBO FAMILY
+http://181.189.244.253:8000/play/a01b/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/HBO_Plus.png",HBO PLUS HD
+http://181.189.244.253:8000/play/a01a/index.m3u8
+#EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/1007/946/png-transparent-hbo-2-television-show-streaming-media-production-company-television-text-logo-thumbnail.png",HBO2 HD
+http://181.189.244.253:8000/play/a019/index.m3u8
+#EXTINF:-1 tvg-logo="https://i1.sndcdn.com/artworks-000157487060-tbt6av-t500x500.jpg",NICK
+http://179.51.136.19:8000/play/a0q4/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEgF75q8C0UxecQbRVo_g_WSDtb0vgY2azzSOCd-ftbw&s=10",PARMOUNT
+http://179.51.136.19:8000/play/a1am/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/13/Rts_logo.png",RTS
+https://library-getafix.fireclip.tv/660df7f111b13511c37c8316/live/live_1.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCNZ77eRs9OMXT8gkbhY1u6_y3Xkx3CIBNCxDjSp76fVuCPAvSH_Q44zfJ&s=10",RTU
+https://video1.makrodigital.com/rtu/rtu/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/Sony_Channel_Logo.png",SONY CHANNEL
+http://179.51.136.19:8000/play/a1aa/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/1200px-SpaceLogo.svg.png",SPACE
+http://181.78.106.127:9000/play/ca072/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.mitvstatic.com/channels/fd8cde27-1fa8-46f4-a2ff-96436bbe6912_m.jpg",STUDIO UNIVERSAL
+http://181.119.86.68:8000/play/c024/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Telemundo_logo_2012.svg/640px-Telemundo_logo_2012.svg.png",TELEMUNDO
+http://181.119.86.68:8000/play/b023/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Tlnovelas_logo_2021.png",TLNOVELAS
+http://181.119.85.222:8000/play/a00d/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.vertvcable.com/wp-content/uploads/2022/08/tooncast.jpg",TOONCAST
+http://179.51.136.19:8000/play/a0wh/index.m3u8
